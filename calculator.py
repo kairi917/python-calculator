@@ -12,3 +12,8 @@ def multiply(a, b):
     return a * b
 
 print(multiply(2, 3))
+
+def divide(a, b):
+    return a / b
+
+print(divide(2, 3))
