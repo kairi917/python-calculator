@@ -58,3 +58,25 @@ def gcd(a: int, b: int) -> int:
 def lcm(a: int, b: int) -> int:
     """Berechnet das kleinste gemeinsame Vielfache zweier ganzer Zahlen."""
     return math.lcm(a, b)
+
+
+def show_examples() -> None:
+    """Gibt Beispielrechnungen für alle Funktionen im Terminal aus."""
+    examples: list[tuple[str, float | int]] = [
+        ("power(2, 10)", power(2, 10)),
+        ("square_root(81)", square_root(81)),
+        ("modulo(17, 5)", modulo(17, 5)),
+        ("factorial(6)", factorial(6)),
+        ("absolute(-42)", absolute(-42)),
+        ("percentage(30, 120)", percentage(30, 120)),
+        ("logarithm(100, 10)", logarithm(100, 10)),
+        ("gcd(48, 18)", gcd(48, 18)),
+        ("lcm(8, 12)", lcm(8, 12)),
+    ]
+    print("Erweiterter Rechner – Beispiele")
+    for label, result in examples:
+        print(f"{label} = {result}")
+
+
+if __name__ == "__main__":
+    show_examples()

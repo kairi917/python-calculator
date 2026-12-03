@@ -13,6 +13,7 @@ from advanced_calculator import (
     modulo,
     percentage,
     power,
+    show_examples,
     square_root,
 )
 
@@ -72,3 +73,12 @@ def test_gcd_and_lcm() -> None:
     """Größter gemeinsamer Teiler und kleinstes gemeinsames Vielfaches."""
     assert gcd(12, 18) == 6
     assert lcm(4, 6) == 12
+
+
+def test_show_examples(capsys: pytest.CaptureFixture[str]) -> None:
+    """Die Beispielausgabe nennt jede Funktion und ihr Ergebnis."""
+    show_examples()
+    output = capsys.readouterr().out
+    assert "power(2, 10) = 1024" in output
+    assert "factorial(6) = 720" in output
+    assert "lcm(8, 12) = 24" in output
